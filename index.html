@@ -267,7 +267,8 @@
           radial-gradient(700px 460px at 88% 96%, var(--glow-teal), transparent 65%);
       }
       ::selection{background:var(--gold); color:#231a00}
-      section[id], header[id]{scroll-margin-top:calc(var(--header-h) + 18px)}
+      section[id], header[id]{scroll-margin-top:calc(var(--header-h) + 86px)}
+      @media (max-width:960px){section[id], header[id]{scroll-margin-top:calc(var(--header-h) + 214px)}}
       :focus-visible{outline:3px solid var(--gold); outline-offset:2px; border-radius:6px}
 
       /* Sticky glass header */
@@ -732,6 +733,104 @@
         .landing-logo{width:118px;height:118px}
         .landing-mv{grid-template-columns:1fr}
       }
+
+      /* YouTube channel link, header, landing, Harvest and footer */
+      .yt-icon{width:27px;height:20px;flex:none}
+      .btn-yt{background:#ff0000;color:#fff}
+      .btn-yt:hover{background:#e60000;box-shadow:0 14px 30px rgba(255,0,0,.38)}
+      .btn-yt .yt-bg{fill:#fff}
+      .btn-yt .yt-play{fill:#ff0000}
+      .nav-yt{margin-left:8px;display:inline-flex;align-items:center;gap:8px;min-height:44px;
+        padding:8px 15px;border-radius:999px;background:#ff0000;color:#fff;font-weight:800;
+        font-size:.92rem;text-decoration:none;white-space:nowrap;
+        box-shadow:0 8px 22px rgba(255,0,0,.32);
+        transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+      .nav-yt:hover{background:#e60000;transform:translateY(-2px);box-shadow:0 14px 28px rgba(255,0,0,.42)}
+      .nav-yt .yt-bg{fill:#fff}
+      .nav-yt .yt-play{fill:#ff0000}
+      @media (max-width:1280px){
+        .nav-yt span{display:none}
+        .nav-yt{padding:8px 11px}
+      }
+      @media (max-width:960px){
+        .nav-yt{margin:8px 0 2px;justify-content:center;padding:13px 20px}
+        .nav-yt span{display:inline}
+      }
+      .foot-yt{margin-top:18px;display:inline-flex;align-items:center;gap:10px;min-height:48px;
+        padding:10px 20px;border-radius:999px;background:#ff0000;color:#fff !important;
+        font-weight:800;font-size:.95rem;text-decoration:none;
+        box-shadow:0 10px 26px rgba(255,0,0,.3);
+        transition:transform .25s ease,background .25s ease}
+      .foot-yt:hover{background:#e60000;transform:translateY(-2px);text-decoration:none !important}
+      .foot-yt .yt-bg{fill:#fff}
+      .foot-yt .yt-play{fill:#ff0000}
+      .foot-social a{gap:10px}
+      .foot-social .yt-icon{width:24px;height:18px}
+      /* ===== Accessible platform buttons: header bar, follow section, footer ===== */
+      .pf-icon{width:22px;height:22px;flex:none}
+      .pf-yt{width:27px;height:20px}
+      .platform-bar{border-top:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+      .platform-bar-inner{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:9px;padding-bottom:9px}
+      .platform-bar-label{font-size:.82rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#a9c6d8;margin-right:2px}
+      .pf-btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:10px 18px;border-radius:999px;
+        color:#fff;font-weight:800;font-size:.95rem;text-decoration:none;line-height:1.2;
+        border:1px solid rgba(255,255,255,.22);
+        transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+      .pf-btn:hover{transform:translateY(-2px);text-decoration:none}
+      .pf-btn:active{transform:scale(.97)}
+      .pf-email{background:#0e8a7b}.pf-email:hover{background:#0fa08d;box-shadow:0 12px 26px rgba(14,138,123,.42)}
+      .pf-ig{background:linear-gradient(45deg,#f09433,#e6683c 28%,#dc2743 52%,#cc2366 74%,#bc1888)}
+      .pf-ig:hover{box-shadow:0 12px 26px rgba(220,39,67,.45)}
+      .pf-tiktok{background:#111;border-color:rgba(255,255,255,.35);box-shadow:inset 2px 0 0 #25f4ee,inset -2px 0 0 #fe2c55}
+      .pf-tiktok:hover{background:#1d1d1f;box-shadow:inset 2px 0 0 #25f4ee,inset -2px 0 0 #fe2c55,0 12px 26px rgba(0,0,0,.45)}
+      .pf-yt-btn{background:#ff0000}.pf-yt-btn:hover{background:#e60000;box-shadow:0 12px 26px rgba(255,0,0,.42)}
+      .pf-in{background:#0a66c2}.pf-in:hover{background:#0958a6;box-shadow:0 12px 26px rgba(10,102,194,.45)}
+      /* follow section */
+      .follow-band{margin-top:30px;border-radius:24px;padding:36px 38px;color:#fff;box-shadow:var(--shadow);
+        background:radial-gradient(480px 300px at 92% 0%,rgba(14,138,123,.45),transparent 65%),
+        radial-gradient(420px 280px at 4% 104%,rgba(245,197,24,.24),transparent 65%),
+        linear-gradient(155deg,#14506e 0%,var(--navy) 55%,var(--navy-2) 100%);
+        border:1px solid rgba(255,255,255,.16)}
+      .follow-band h2{font-size:clamp(1.7rem,3.8vw,2.4rem);font-weight:800}
+      .follow-band .follow-lede{margin-top:12px;color:#dcecf5;max-width:42rem}
+      .follow-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:26px}
+      .follow-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:132px;
+        padding:20px;border-radius:18px;color:#fff;text-decoration:none;
+        background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+        -webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);
+        transition:transform .3s ease,background .3s ease,border-color .3s ease,box-shadow .3s ease}
+      .follow-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.16);border-color:rgba(245,197,24,.55);
+        box-shadow:0 20px 42px rgba(0,0,0,.32);text-decoration:none}
+      .follow-card .pf-tile{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;color:#fff;flex:none}
+      .follow-card .pf-tile .pf-icon{width:27px;height:27px}
+      .follow-card .pf-tile .pf-yt{width:32px;height:23px}
+      .pf-tile-email{background:#0e8a7b}
+      .pf-tile-ig{background:linear-gradient(45deg,#f09433,#e6683c 28%,#dc2743 52%,#cc2366 74%,#bc1888)}
+      .pf-tile-tiktok{background:#111;box-shadow:inset 3px 0 0 #25f4ee,inset -3px 0 0 #fe2c55}
+      .pf-tile-yt{background:#ff0000}
+      .pf-tile-in{background:#0a66c2}
+      .follow-card .pf-name{font-family:"Sora",sans-serif;font-size:1.08rem;font-weight:800;line-height:1.2}
+      .follow-card .pf-handle{display:block;margin-top:3px;font-size:.9rem;font-weight:600;color:#c6dcea;overflow-wrap:anywhere}
+      .follow-card .pf-go{margin-top:auto;font-size:.88rem;font-weight:800;color:var(--gold)}
+      /* footer platform buttons */
+      .foot-platforms{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+      .foot-platforms .pf-btn{justify-content:flex-start;width:100%;min-height:52px}
+      .foot-platforms .pf-handle{display:block;font-size:.8rem;font-weight:600;color:rgba(255,255,255,.85);overflow-wrap:anywhere}
+      footer .pf-btn{color:#fff}
+      footer .pf-btn:hover{text-decoration:none;transform:translateY(-2px)}
+      .join-actions .pf-btn{min-height:52px}
+      @media (max-width:960px){
+        .platform-bar-inner{gap:7px}
+        .platform-bar-label{width:100%}
+        .pf-btn{padding:9px 15px;font-size:.92rem}
+      }
+      @media (max-width:560px){
+        .follow-band{padding:28px 22px}
+        .follow-grid{grid-template-columns:1fr}
+        .follow-card{min-height:0}
+        .platform-bar .pf-btn{flex:1 1 42%;justify-content:center}
+      }
+
     </style>
   </head>
   <body>
@@ -771,19 +870,32 @@
               <a href="#series">Latest episode<span>Episode 10: Digital Twins for Meat</span></a>
               <a href="#pillars">Three pillars<span>Plant-based, cellular, fermentation</span></a>
               <a href="#episodes">All 10 episodes<span>Watch on Instagram and TikTok</span></a>
+              <a href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener">YouTube channel<span>@mcgillaltprotein, episodes rolling out daily</span></a>
             </div>
           </div>
           <div class="nav-item">
-            <button class="nav-link" type="button" aria-expanded="false" aria-haspopup="true" data-sections="register">Join <span class="chev" aria-hidden="true"></span></button>
+            <button class="nav-link" type="button" aria-expanded="false" aria-haspopup="true" data-sections="register connect">Join <span class="chev" aria-hidden="true"></span></button>
             <div class="dropdown">
               <a href="#register">Register<span>Become a member, all disciplines welcome</span></a>
               <a href="https://forms.cloud.microsoft/r/eeC2WMEA4R" target="_blank" rel="noopener">Membership form<span>Open the registration form</span></a>
               <a href="#team">Open roles<span>Lead a portfolio with us</span></a>
+              <a href="#connect">Follow and connect<span>Email, Instagram, TikTok, YouTube, LinkedIn</span></a>
               <a href="mailto:mcgillaltprotein@gmail.com">Contact us<span>mcgillaltprotein@gmail.com</span></a>
             </div>
           </div>
           <a class="nav-cta" href="#register">Register</a>
         </nav>
+      </div>
+
+      <div class="platform-bar">
+        <div class="wrap platform-bar-inner" role="group" aria-label="Contact and social media links">
+          <span class="platform-bar-label" aria-hidden="true">Connect</span>
+              <a class="pf-btn pf-email" href="mailto:mcgillaltprotein@gmail.com" aria-label="Email the McGill Alternative Protein Project at mcgillaltprotein@gmail.com"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pf-text"><span class="pf-name">Email</span></span></a>
+              <a class="pf-btn pf-ig" href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on Instagram, @mcgillaltprotein"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.4" fill="currentColor"/></svg><span class="pf-text"><span class="pf-name">Instagram</span></span></a>
+              <a class="pf-btn pf-tiktok" href="https://www.tiktok.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on TikTok, @mcgillaltprotein"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29-.05.59 0 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 1 0 15.9 15.67v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.08-.1z"/></svg><span class="pf-text"><span class="pf-name">TikTok</span></span></a>
+              <a class="pf-btn pf-yt-btn" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Watch McGill Alternative Protein Project on YouTube, @mcgillaltprotein"><svg class="pf-icon pf-yt" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="M11.2 14.4V5.6L18.6 10z" fill="#ff0000"/></svg><span class="pf-text"><span class="pf-name">YouTube</span></span></a>
+              <a class="pf-btn pf-in" href="https://www.linkedin.com/company/mcgillapp" target="_blank" rel="noopener" aria-label="Connect with McGill Alt Protein Project on LinkedIn"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg><span class="pf-text"><span class="pf-name">LinkedIn</span></span></a>
+        </div>
       </div>
       <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     </header>
@@ -812,6 +924,7 @@
         <div class="landing-actions">
           <a class="btn btn-gold" href="#home">Explore the project</a>
           <a class="btn btn-ghost" href="https://forms.cloud.microsoft/r/eeC2WMEA4R" target="_blank" rel="noopener">Become a member</a>
+          <a class="btn btn-yt" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener"><svg class="yt-icon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect class="yt-bg" width="28" height="20" rx="5" fill="#ff0000"/><path class="yt-play" d="M11.2 14.4V5.6L18.6 10z" fill="#fff"/></svg> Watch on YouTube</a>
           <span class="landing-scroll">Start with Home, then meet the team, our events and Harvest of Tomorrow.</span>
         </div>
       </div>
@@ -828,6 +941,7 @@
               <a class="btn btn-red" href="https://forms.cloud.microsoft/r/eeC2WMEA4R" target="_blank" rel="noopener">Become a member</a>
               <a class="btn btn-gold" href="#what-we-do">What we do</a>
               <a class="btn btn-ghost" href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener">Follow @mcgillaltprotein</a>
+              <a class="btn btn-yt" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener"><svg class="yt-icon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect class="yt-bg" width="28" height="20" rx="5" fill="#ff0000"/><path class="yt-play" d="M11.2 14.4V5.6L18.6 10z" fill="#fff"/></svg> YouTube channel</a>
             </div>
             <p class="mission-line">Our mission: to position McGill University as a <span>leading hub for alternative protein education, research and innovation</span>.</p>
           </div>
@@ -1220,6 +1334,7 @@
               <div class="latest-actions">
                 <a class="btn btn-white" href="https://www.instagram.com/reel/DhGBdhCv7Mu/" target="_blank" rel="noopener">Watch on Instagram</a>
                 <a class="btn btn-ghost" href="https://www.tiktok.com/@mcgillaltprotein/video/7720660426316467476" target="_blank" rel="noopener">Watch on TikTok</a>
+                <a class="btn btn-yt" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener"><svg class="yt-icon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect class="yt-bg" width="28" height="20" rx="5" fill="#ff0000"/><path class="yt-play" d="M11.2 14.4V5.6L18.6 10z" fill="#fff"/></svg> Watch on YouTube</a>
               </div>
             </div>
             <figure class="latest-photo">
@@ -1286,7 +1401,7 @@
             <p class="big-line">10 episodes · 10 days · 10 Shorts</p>
             <p>Episodes 1 to 9 are being rebuilt, one a day, to the level of Episode 10, with actual pictures with animated backgrounds, motion effects, diagrams, interactive charts and icons on every beat, with voice and visuals checked beat by beat. The rebuilt episodes go to YouTube only; Instagram and TikTok keep the versions already live there, including the new Episode 10. Episode 11, opening the precision fermentation block, follows after December 27.</p>
             <div class="proj-actions">
-              <a class="btn btn-red" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener">McGill Alt Protein on YouTube</a>
+              <a class="btn btn-yt" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener"><svg class="yt-icon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect class="yt-bg" width="28" height="20" rx="5" fill="#ff0000"/><path class="yt-play" d="M11.2 14.4V5.6L18.6 10z" fill="#fff"/></svg> McGill Alt Protein on YouTube</a>
               <a class="btn btn-navy" href="#schedule">See the day-by-day schedule</a>
             </div>
           </div>
@@ -1528,10 +1643,11 @@
               </div>
               <div class="join-actions">
                 <a class="btn btn-gold" href="https://forms.cloud.microsoft/r/eeC2WMEA4R" target="_blank" rel="noopener">Become a member</a>
-                <a class="btn btn-ghost" href="mailto:mcgillaltprotein@gmail.com">Email the project</a>
-                <a class="btn btn-ghost" href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener">Follow on Instagram</a>
-                <a class="btn btn-ghost" href="https://www.tiktok.com/@mcgillaltprotein" target="_blank" rel="noopener">Follow on TikTok</a>
-                <a class="btn btn-ghost" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener">Watch on YouTube</a>
+                <a class="pf-btn pf-email" href="mailto:mcgillaltprotein@gmail.com" aria-label="Email the McGill Alternative Protein Project at mcgillaltprotein@gmail.com"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pf-text"><span class="pf-name">Email</span></span></a>
+              <a class="pf-btn pf-ig" href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on Instagram, @mcgillaltprotein"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.4" fill="currentColor"/></svg><span class="pf-text"><span class="pf-name">Instagram</span></span></a>
+              <a class="pf-btn pf-tiktok" href="https://www.tiktok.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on TikTok, @mcgillaltprotein"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29-.05.59 0 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 1 0 15.9 15.67v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.08-.1z"/></svg><span class="pf-text"><span class="pf-name">TikTok</span></span></a>
+              <a class="pf-btn pf-yt-btn" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Watch McGill Alternative Protein Project on YouTube, @mcgillaltprotein"><svg class="pf-icon pf-yt" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="M11.2 14.4V5.6L18.6 10z" fill="#ff0000"/></svg><span class="pf-text"><span class="pf-name">YouTube</span></span></a>
+              <a class="pf-btn pf-in" href="https://www.linkedin.com/company/mcgillapp" target="_blank" rel="noopener" aria-label="Connect with McGill Alt Protein Project on LinkedIn"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg><span class="pf-text"><span class="pf-name">LinkedIn</span></span></a>
               </div>
             </div>
             <figure class="flyer-fig">
@@ -1540,6 +1656,44 @@
               </a>
               <figcaption>Our membership flyer. Tap it, scan the QR code, or use the Become a member button to register.</figcaption>
             </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="connect" aria-labelledby="connect-heading">
+      <div class="wrap">
+        <div class="follow-band">
+          <span class="sec-tag">Connect</span>
+          <h2 id="connect-heading">Follow and connect with us</h2>
+          <p class="follow-lede">Episodes, events and community updates, wherever you already are. Tap a platform to reach us, or email the project directly.</p>
+          <div class="follow-grid">
+            <a class="follow-card" href="mailto:mcgillaltprotein@gmail.com" aria-label="Email the McGill Alternative Protein Project at mcgillaltprotein@gmail.com">
+              <span class="pf-tile pf-tile-email"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span><span class="pf-name">Email</span><span class="pf-handle">mcgillaltprotein@gmail.com</span></span>
+              <span class="pf-go">Email us &#8599;</span>
+            </a>
+            <a class="follow-card" href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on Instagram, @mcgillaltprotein">
+              <span class="pf-tile pf-tile-ig"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.4" fill="currentColor"/></svg></span>
+              <span><span class="pf-name">Instagram</span><span class="pf-handle">@mcgillaltprotein</span></span>
+              <span class="pf-go">Follow &#8599;</span>
+            </a>
+            <a class="follow-card" href="https://www.tiktok.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on TikTok, @mcgillaltprotein">
+              <span class="pf-tile pf-tile-tiktok"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29-.05.59 0 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 1 0 15.9 15.67v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.08-.1z"/></svg></span>
+              <span><span class="pf-name">TikTok</span><span class="pf-handle">@mcgillaltprotein</span></span>
+              <span class="pf-go">Follow &#8599;</span>
+            </a>
+            <a class="follow-card" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Watch McGill Alternative Protein Project on YouTube, @mcgillaltprotein">
+              <span class="pf-tile pf-tile-yt"><svg class="pf-icon pf-yt" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="M11.2 14.4V5.6L18.6 10z" fill="#ff0000"/></svg></span>
+              <span><span class="pf-name">YouTube</span><span class="pf-handle">@mcgillaltprotein</span></span>
+              <span class="pf-go">Watch &#8599;</span>
+            </a>
+            <a class="follow-card" href="https://www.linkedin.com/company/mcgillapp" target="_blank" rel="noopener" aria-label="Connect with McGill Alt Protein Project on LinkedIn">
+              <span class="pf-tile pf-tile-in"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+              <span><span class="pf-name">LinkedIn</span><span class="pf-handle">McGill Alt Protein Project</span></span>
+              <span class="pf-go">Connect &#8599;</span>
+            </a>
           </div>
         </div>
       </div>
@@ -1566,19 +1720,21 @@
               <li><a href="#harvest">Harvest of Tomorrow</a></li>
               <li><a href="#episodes">All 10 episodes</a></li>
               <li><a href="#register">Register: become a member</a></li>
+              <li><a href="#connect">Follow and connect</a></li>
             </ul>
           </div>
           <div>
-            <h3>Follow @mcgillaltprotein</h3>
-            <ul>
-              <li><a href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener">Instagram</a></li>
-              <li><a href="https://www.tiktok.com/@mcgillaltprotein" target="_blank" rel="noopener">TikTok</a></li>
-              <li><a href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener">YouTube</a></li>
-              <li><a href="mailto:mcgillaltprotein@gmail.com">mcgillaltprotein@gmail.com</a></li>
+            <h3>Follow and connect</h3>
+            <ul class="foot-platforms">
+              <li><a class="pf-btn pf-email" href="mailto:mcgillaltprotein@gmail.com" aria-label="Email the McGill Alternative Protein Project at mcgillaltprotein@gmail.com"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pf-text"><span class="pf-name">Email</span><span class="pf-handle">mcgillaltprotein@gmail.com</span></span></a></li>
+              <li><a class="pf-btn pf-ig" href="https://www.instagram.com/mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on Instagram, @mcgillaltprotein"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.4" fill="currentColor"/></svg><span class="pf-text"><span class="pf-name">Instagram</span><span class="pf-handle">@mcgillaltprotein</span></span></a></li>
+              <li><a class="pf-btn pf-tiktok" href="https://www.tiktok.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Follow McGill Alternative Protein Project on TikTok, @mcgillaltprotein"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29-.05.59 0 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 1 0 15.9 15.67v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.08-.1z"/></svg><span class="pf-text"><span class="pf-name">TikTok</span><span class="pf-handle">@mcgillaltprotein</span></span></a></li>
+              <li><a class="pf-btn pf-yt-btn" href="https://www.youtube.com/@mcgillaltprotein" target="_blank" rel="noopener" aria-label="Watch McGill Alternative Protein Project on YouTube, @mcgillaltprotein"><svg class="pf-icon pf-yt" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="M11.2 14.4V5.6L18.6 10z" fill="#ff0000"/></svg><span class="pf-text"><span class="pf-name">YouTube</span><span class="pf-handle">@mcgillaltprotein</span></span></a></li>
+              <li><a class="pf-btn pf-in" href="https://www.linkedin.com/company/mcgillapp" target="_blank" rel="noopener" aria-label="Connect with McGill Alt Protein Project on LinkedIn"><svg class="pf-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg><span class="pf-text"><span class="pf-name">LinkedIn</span><span class="pf-handle">McGill Alt Protein Project</span></span></a></li>
             </ul>
           </div>
         </div>
-        <div class="foot-base">McGill Alternative Protein Project · McGill chapter of the GFI Alt Protein Project · @mcgillaltprotein on Instagram, TikTok and YouTube.</div>
+        <div class="foot-base">McGill Alternative Protein Project · McGill chapter of the GFI Alt Protein Project · @mcgillaltprotein on Instagram, TikTok and YouTube, McGill Alt Protein Project on LinkedIn.</div>
       </div>
     </footer>
 
@@ -1702,7 +1858,7 @@
               });
             });
           }, { rootMargin: '-38% 0px -55% 0px' });
-          ['home','about','what-we-do','events','recent-programs','team','harvest','series','pillars','youtube','episodes','schedule','register']
+          ['home','about','what-we-do','events','recent-programs','team','harvest','series','pillars','youtube','episodes','schedule','register','connect']
             .forEach(function (id) {
               var el = document.getElementById(id);
               if (el) spy.observe(el);
