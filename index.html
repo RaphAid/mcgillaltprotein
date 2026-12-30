@@ -8,7 +8,8 @@
        pathway explorer, timeline, YouTube rollout, searchable episode flip cards,
        day by day schedule), register, connect, bottom navigation (phone), footer.
     3. Script: small focused modules, each with its own heading comment:
-       episode search and filter, pathway explorer, dropdown menus, mobile menu,
+       live interactive wave background, episode search and filter, pathway explorer,
+       dropdown menus, mobile menu,
        scroll reveal, active navigation, scroll progress, flip cards,
        animated counters, tilt with shine, button ripple.
   Images live in assets/. See README.md for the export steps to GitHub Pages.
@@ -136,7 +137,8 @@
       .sched-when span{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.8rem;color:var(--ink-soft)}
       .sched-what b{display:block;font-size:.98rem}
       .sched-what span{font-size:.88rem;color:var(--ink-soft)}
-      footer{margin-top:64px;background:var(--navy-2);color:#c6dcea}
+      footer{margin-top:64px;color:#c6dcea;
+        background:linear-gradient(120deg,rgba(10,42,66,.87) 0%,rgba(6,28,46,.9) 45%,rgba(11,92,80,.84) 100%)}
       .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding:44px 0 40px}
       footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
       footer p,footer li{font-size:.93rem}
@@ -261,7 +263,6 @@
         --glass:rgba(255,255,255,.9); --glass-strong:rgba(255,255,255,.96);
         --glass-border:rgba(255,255,255,.65); --glass-shadow:0 12px 34px rgba(10,42,66,.12);
         --glass-shadow-hover:0 22px 48px rgba(10,42,66,.18);
-        --glow-teal:rgba(14,138,123,.16); --glow-gold:rgba(245,197,24,.18); --glow-red:rgba(217,43,43,.10);
         --header-h:68px;
       }
       @media (prefers-color-scheme: dark){
@@ -269,16 +270,7 @@
           --glass:rgba(22,45,61,.92); --glass-strong:rgba(28,55,73,.97);
           --glass-border:rgba(255,255,255,.14); --glass-shadow:0 12px 34px rgba(0,0,0,.38);
           --glass-shadow-hover:0 22px 48px rgba(0,0,0,.5);
-          --glow-teal:rgba(14,138,123,.22); --glow-gold:rgba(245,197,24,.12); --glow-red:rgba(217,43,43,.14);
         }
-      }
-      body::before{
-        content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
-        background:
-          radial-gradient(560px 380px at 8% 12%, var(--glow-teal), transparent 65%),
-          radial-gradient(620px 420px at 96% 34%, var(--glow-gold), transparent 65%),
-          radial-gradient(560px 420px at 18% 82%, var(--glow-red), transparent 65%),
-          radial-gradient(700px 460px at 88% 96%, var(--glow-teal), transparent 65%);
       }
       ::selection{background:var(--gold); color:#231a00}
       section[id], header[id]{scroll-margin-top:calc(var(--header-h) + 86px)}
@@ -367,11 +359,7 @@
 
       /* Hero glass and entrance motion */
       .hero{position:relative; padding:44px 0 34px;
-        background:
-          radial-gradient(520px 340px at 88% 8%, rgba(14,138,123,.42), transparent 65%),
-          radial-gradient(460px 320px at 6% 92%, rgba(217,43,43,.3), transparent 65%),
-          radial-gradient(380px 260px at 58% 108%, rgba(245,197,24,.22), transparent 65%),
-          linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);
+        background:linear-gradient(120deg,rgba(16,74,104,.82) 0%,rgba(10,42,66,.86) 42%,rgba(11,92,80,.8) 74%,rgba(6,28,46,.88) 100%);
       }
       .hero .wrap{position:relative; z-index:1}
       .hero-pill{
@@ -452,11 +440,8 @@
       .split figure img{border-radius:16px}
       .split figcaption{background:transparent; padding:12px 8px 4px}
       .latest-band, .join-band{
-        position:relative;
-        background:
-          radial-gradient(480px 300px at 92% 0%, rgba(14,138,123,.45), transparent 65%),
-          radial-gradient(420px 280px at 4% 104%, rgba(245,197,24,.24), transparent 65%),
-          linear-gradient(155deg,#14506e 0%,var(--navy) 55%,var(--navy-2) 100%);
+        position:relative; overflow:hidden;
+        background:linear-gradient(120deg,rgba(20,80,110,.84) 0%,rgba(10,42,66,.87) 45%,rgba(11,92,80,.82) 78%,rgba(6,28,46,.9) 100%);
         border:1px solid rgba(255,255,255,.16);
       }
       .eyebrow{ -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px)}
@@ -601,10 +586,7 @@
       .flip:hover .flip-face, .flip:focus-within .flip-face{
         box-shadow:0 26px 54px rgba(10,42,66,.24), 0 0 0 1px rgba(245,197,24,.35), 0 0 34px rgba(14,138,123,.22)}
       .flip-back{transform:rotateY(180deg); color:#eef6fb; border:1px solid rgba(255,255,255,.22);
-        background:
-          radial-gradient(300px 200px at 92% 0%, rgba(14,138,123,.5), transparent 65%),
-          radial-gradient(260px 190px at 4% 106%, rgba(245,197,24,.28), transparent 65%),
-          linear-gradient(155deg,#14506e 0%, var(--navy) 58%, var(--navy-2) 100%);
+        background:linear-gradient(125deg,#14506e 0%,var(--navy) 45%,#0b5c50 80%,var(--navy-2) 100%);
         box-shadow:var(--glass-shadow)}
       .flip-back h3{font-size:1.02rem; font-weight:800; color:var(--gold); margin-bottom:9px}
       .flip-back p{font-size:.93rem; color:#dcecf5; line-height:1.55}
@@ -636,15 +618,12 @@
       .flip-arrow{display:inline-block; font-size:1rem; line-height:1; transition:transform .5s ease}
       .flip:hover .flip-arrow, .flip.flipped .flip-arrow{transform:rotate(180deg)}
       .flip.feature .flip-front{color:#fff; border-color:rgba(255,255,255,.24);
-        background:
-          radial-gradient(300px 200px at 92% 0%, rgba(245,197,24,.32), transparent 65%),
-          linear-gradient(155deg,#14506e 0%, var(--navy) 60%, var(--navy-2) 100%)}
+        background:linear-gradient(125deg,#14506e 0%,var(--navy) 48%,#7a5a08 115%,var(--navy-2) 100%)}
       .flip.feature .flip-icon{background:var(--gold); color:#231a00; box-shadow:0 14px 28px rgba(245,197,24,.4)}
       .flip.feature .flip-btn{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.35); color:#fff}
       .flip.feature .flip-btn:hover{background:var(--gold); color:#231a00; border-color:var(--gold)}
-      .flip.feature .flip-back{background:
-          radial-gradient(300px 200px at 92% 0%, rgba(217,43,43,.42), transparent 65%),
-          linear-gradient(155deg,#17486b 0%, var(--navy) 58%, var(--navy-2) 100%)}
+      .flip.feature .flip-back{
+        background:linear-gradient(125deg,#17486b 0%,var(--navy) 48%,#6e2323 115%,var(--navy-2) 100%)}
       @media (max-width:860px){ .flip-act{height:316px} .flip-obj{height:280px} }
       @media (max-width:400px){ .flip-act{height:348px} .flip-back p{font-size:.9rem} }
 
@@ -684,7 +663,7 @@
         border-color:rgba(245,197,24,.5)}
       .hero-photo{will-change:transform; transform-style:preserve-3d}
       .hero-photo .tilt-shine{position:absolute; inset:0; border-radius:24px; pointer-events:none; opacity:0;
-        background:radial-gradient(420px 300px at var(--mx,50%) var(--my,50%), rgba(255,255,255,.22), transparent 65%);
+        background:linear-gradient(115deg,transparent calc(var(--mx,50%) - 38%),rgba(255,255,255,.2) var(--mx,50%),transparent calc(var(--mx,50%) + 38%));
         transition:opacity .35s ease}
       .hero-photo.tilting .tilt-shine{opacity:1}
       .latest-photo{transition:transform .45s ease, box-shadow .45s ease}
@@ -708,11 +687,7 @@
 
       /* Landing section, in the project banner artwork style */
       .landing{position:relative;overflow:hidden;color:#f4f1e8;padding:52px 0 56px;
-        background:linear-gradient(150deg,#17352c 0%,#10261f 55%,#0b1d17 100%)}
-      .landing::before{content:"";position:absolute;right:-16vw;top:-24vw;width:52vw;height:52vw;
-        border-radius:50%;background:radial-gradient(circle at 35% 35%,#7a2e2a,#5c211d 70%);opacity:.85;pointer-events:none}
-      .landing::after{content:"";position:absolute;left:-12vw;bottom:-20vw;width:38vw;height:38vw;
-        border-radius:50%;background:radial-gradient(circle at 60% 40%,rgba(14,138,123,.5),transparent 70%);pointer-events:none}
+        background:linear-gradient(120deg,rgba(23,53,44,.84) 0%,rgba(16,38,31,.87) 42%,rgba(11,92,80,.8) 76%,rgba(11,29,23,.89) 100%)}
       .landing .wrap{position:relative;z-index:1}
       .landing-banner{display:flex;align-items:center;gap:30px;flex-wrap:wrap;
         animation:heroIn .85s cubic-bezier(.2,.8,.25,1) backwards}
@@ -800,10 +775,8 @@
       .pf-yt-btn{background:#ff0000}.pf-yt-btn:hover{background:#e60000;box-shadow:0 12px 26px rgba(255,0,0,.42)}
       .pf-in{background:#0a66c2}.pf-in:hover{background:#0958a6;box-shadow:0 12px 26px rgba(10,102,194,.45)}
       /* follow section */
-      .follow-band{margin-top:30px;border-radius:24px;padding:36px 38px;color:#fff;box-shadow:var(--shadow);
-        background:radial-gradient(480px 300px at 92% 0%,rgba(14,138,123,.45),transparent 65%),
-        radial-gradient(420px 280px at 4% 104%,rgba(245,197,24,.24),transparent 65%),
-        linear-gradient(155deg,#14506e 0%,var(--navy) 55%,var(--navy-2) 100%);
+      .follow-band{margin-top:30px;border-radius:24px;padding:36px 38px;color:#fff;box-shadow:var(--shadow);overflow:hidden;
+        background:linear-gradient(120deg,rgba(20,80,110,.84) 0%,rgba(10,42,66,.87) 45%,rgba(11,92,80,.82) 78%,rgba(6,28,46,.9) 100%);
         border:1px solid rgba(255,255,255,.16)}
       .follow-band h2{font-size:clamp(1.7rem,3.8vw,2.4rem);font-weight:800}
       .follow-band .follow-lede{margin-top:12px;color:#dcecf5;max-width:42rem}
@@ -852,12 +825,6 @@
         .site-header,.dropdown,.main-nav{background:#082234}
         .mv-card,.why-card,.join-card,.follow-card,.stat,.mission-line,.hero-photo,.flyer-fig{background:rgba(10,42,66,.92)}
       }
-      body::after{content:"";position:fixed;inset:-12vmax;z-index:-1;pointer-events:none;opacity:.55;
-        background:radial-gradient(38vmax 28vmax at 12% 18%,rgba(14,138,123,.14),transparent 65%),
-                   radial-gradient(34vmax 26vmax at 88% 30%,rgba(245,197,24,.13),transparent 65%),
-                   radial-gradient(36vmax 28vmax at 70% 92%,rgba(217,43,43,.08),transparent 65%);
-        animation:liveDrift 26s ease-in-out infinite alternate}
-      @keyframes liveDrift{from{transform:translate3d(-1.5%,-1%,0) scale(1)}to{transform:translate3d(1.5%,1.2%,0) scale(1.05)}}
 
       /* Side navigation, desktop */
       .side-nav{display:none}
@@ -954,9 +921,7 @@
       .pathway-tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
       @media (prefers-color-scheme:dark){.pathway-tabs button[aria-selected="true"]{background:var(--gold);color:#231a00;border-color:var(--gold)}}
       .pathway-panel{margin-top:16px;border-radius:22px;padding:26px 28px;color:#eef6fb;
-        background:radial-gradient(420px 240px at 94% 0%,rgba(14,138,123,.5),transparent 65%),
-                   radial-gradient(360px 220px at 2% 108%,rgba(245,197,24,.26),transparent 65%),
-                   linear-gradient(155deg,#14506e 0%,var(--navy) 58%,var(--navy-2) 100%);
+        background:linear-gradient(120deg,rgba(20,80,110,.86) 0%,rgba(10,42,66,.89) 45%,rgba(11,92,80,.84) 78%,rgba(6,28,46,.91) 100%);
         border:1px solid rgba(255,255,255,.2);box-shadow:var(--glass-shadow)}
       .pathway-panel h3{font-size:1.45rem;font-weight:800}
       .pathway-panel .pathway-range{margin-top:6px;font-weight:800;color:var(--gold)}
@@ -994,21 +959,35 @@
       /* Tilt shine targets and button ripple */
       .tilt-card{will-change:transform;transform-style:preserve-3d;position:relative}
       .tilt-card .tilt-glow{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
-        background:radial-gradient(340px 240px at var(--mx,50%) var(--my,50%),rgba(245,197,24,.22),transparent 65%);
+        background:linear-gradient(115deg,transparent calc(var(--mx,50%) - 38%),rgba(245,197,24,.2) var(--mx,50%),transparent calc(var(--mx,50%) + 38%));
         transition:opacity .35s ease}
       .tilt-card.tilting .tilt-glow{opacity:1}
       .btn,.pf-btn,.nav-cta{position:relative;overflow:hidden}
       .ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(255,255,255,.45);
         transform:scale(0);animation:rippleGo .65s ease-out forwards}
       @keyframes rippleGo{to{transform:scale(2.6);opacity:0}}
+      /* ===== Live interactive motion background =====
+         A fixed canvas of flowing green wave ribbons sits behind the whole page.
+         It bends toward the pointer or touch and drifts with scroll, see the
+         liveBackground script module. Dark bands use translucent flowing linear
+         gradients so the ribbons show through, and glass cards keep their solid
+         readable fallback when backdrop blur is unavailable. No circle shapes. */
+      .live-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+      .landing,.hero,.latest-band,.join-band,.follow-band,.pathway-panel,footer{
+        background-size:220% 220%;animation:bandFlow 22s ease-in-out infinite alternate}
+      .flip-back,.flip.feature .flip-front{
+        background-size:220% 220%;animation:bandFlow 16s ease-in-out infinite alternate}
+      @keyframes bandFlow{from{background-position:0% 40%}to{background-position:100% 60%}}
       @media (prefers-reduced-motion:reduce){
-        body::after{animation:none}
+        .landing,.hero,.latest-band,.join-band,.follow-band,.pathway-panel,footer,
+        .flip-back,.flip.feature .flip-front{animation:none}
         .pathway-panel.swap{animation:none}
         .ripple{display:none}
       }
     </style>
   </head>
   <body>
+    <canvas class="live-bg" id="liveBg" aria-hidden="true"></canvas>
 
 
     <nav class="side-nav" aria-label="Side navigation">
@@ -2188,6 +2167,148 @@
       (function () {
         document.documentElement.classList.add('js');
         var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        /* Live interactive wave background.
+           Layered green ribbons flow across a fixed canvas behind the page.
+           They bend toward the pointer or a touch, ripple where pressed, and
+           drift in parallax as the page scrolls. The animation pauses while
+           the tab is hidden, and reduced motion gets one still frame. */
+        (function liveBackground() {
+          var canvas = document.getElementById('liveBg');
+          if (!canvas || !canvas.getContext) return;
+          var ctx = canvas.getContext('2d');
+          var darkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+          var width = 0;
+          var height = 0;
+          var rafId = 0;
+          var running = false;
+          var pointer = { x: -9999, y: -9999, targetX: -9999, targetY: -9999, strength: 0, targetStrength: 0 };
+          var burst = { x: 0, started: -99999 };
+
+          /* One entry per ribbon: vertical home, wave size and speed, band
+             thickness, colour, and depth for pointer and scroll parallax. */
+          var ribbons = [
+            { home: 0.10, amp: 42, wave: 0.0015, speed: 0.00020, thick: 84,  rgb: '14,138,123', alpha: 0.24, depth: 0.45 },
+            { home: 0.26, amp: 56, wave: 0.0012, speed: 0.00016, thick: 118, rgb: '24,166,110', alpha: 0.20, depth: 0.65 },
+            { home: 0.42, amp: 48, wave: 0.0017, speed: 0.00024, thick: 92,  rgb: '46,184,96',  alpha: 0.18, depth: 0.85 },
+            { home: 0.58, amp: 62, wave: 0.0011, speed: 0.00014, thick: 128, rgb: '10,110,86',  alpha: 0.19, depth: 1.00 },
+            { home: 0.73, amp: 50, wave: 0.0016, speed: 0.00021, thick: 96,  rgb: '245,197,24', alpha: 0.13, depth: 0.75 },
+            { home: 0.87, amp: 58, wave: 0.0013, speed: 0.00017, thick: 112, rgb: '14,138,123', alpha: 0.21, depth: 0.55 },
+            { home: 0.97, amp: 40, wave: 0.0019, speed: 0.00026, thick: 76,  rgb: '217,43,43',  alpha: 0.08, depth: 0.40 }
+          ];
+
+          function resize() {
+            var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = Math.round(width * dpr);
+            canvas.height = Math.round(height * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            if (reduced) draw(1400);
+          }
+
+          /* Height of one ribbon at a given x: two travelling sine waves,
+             a scroll parallax phase, a bend toward the pointer, and a
+             fading ripple where the page was pressed. */
+          function ribbonY(ribbon, x, time) {
+            var ampScale = Math.min(1, width / 1000 + 0.45);
+            var phase = time * ribbon.speed + ribbon.home * 9 + window.scrollY * 0.0004 * ribbon.depth;
+            var y = height * ribbon.home
+              + Math.sin(x * ribbon.wave + phase) * ribbon.amp * ampScale
+              + Math.sin(x * ribbon.wave * 2.7 - phase * 1.6) * ribbon.amp * 0.35 * ampScale;
+            var dx = (x - pointer.x) / 280;
+            var pull = Math.exp(-dx * dx) * pointer.strength;
+            y += (pointer.y - y) * pull * 0.4 * ribbon.depth;
+            var age = (time - burst.started) / 900;
+            if (age >= 0 && age < 1) {
+              var bx = (x - burst.x) / 320;
+              y += Math.sin(x * 0.02 - age * 9) * 26 * (1 - age) * Math.exp(-bx * bx) * ribbon.depth;
+            }
+            return y;
+          }
+
+          function drawRibbon(ribbon, time, alphaScale) {
+            var step = Math.max(12, width / 70);
+            var gradient = ctx.createLinearGradient(0, 0, width, 0);
+            var alpha = Math.min(0.42, ribbon.alpha * alphaScale);
+            gradient.addColorStop(0, 'rgba(' + ribbon.rgb + ',' + (alpha * 0.45).toFixed(3) + ')');
+            gradient.addColorStop(0.5, 'rgba(' + ribbon.rgb + ',' + alpha.toFixed(3) + ')');
+            gradient.addColorStop(1, 'rgba(' + ribbon.rgb + ',' + (alpha * 0.45).toFixed(3) + ')');
+            ctx.beginPath();
+            for (var x = -step; x <= width + step; x += step) {
+              var y = ribbonY(ribbon, x, time);
+              if (x < 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+            }
+            for (var rx = width + step; rx >= -step; rx -= step) {
+              var sway = Math.sin(rx * ribbon.wave * 1.8 + time * ribbon.speed * 1.3) * 18;
+              ctx.lineTo(rx, ribbonY(ribbon, rx, time) + ribbon.thick + sway);
+            }
+            ctx.closePath();
+            ctx.fillStyle = gradient;
+            ctx.fill();
+            /* Bright flowing edge along the top of the ribbon. */
+            ctx.beginPath();
+            for (var ex = -step; ex <= width + step; ex += step) {
+              var ey = ribbonY(ribbon, ex, time);
+              if (ex < 0) ctx.moveTo(ex, ey); else ctx.lineTo(ex, ey);
+            }
+            ctx.strokeStyle = 'rgba(' + ribbon.rgb + ',' + Math.min(0.7, alpha * 2.2).toFixed(3) + ')';
+            ctx.lineWidth = 1.6;
+            ctx.stroke();
+          }
+
+          function draw(time) {
+            /* Ease the pointer so the ribbons glide after it. */
+            pointer.x += (pointer.targetX - pointer.x) * 0.06;
+            pointer.y += (pointer.targetY - pointer.y) * 0.06;
+            pointer.strength += (pointer.targetStrength - pointer.strength) * 0.05;
+            ctx.clearRect(0, 0, width, height);
+            var alphaScale = darkScheme.matches ? 1.55 : 1;
+            ribbons.forEach(function (ribbon) { drawRibbon(ribbon, time, alphaScale); });
+          }
+
+          function frame(time) {
+            draw(time);
+            rafId = requestAnimationFrame(frame);
+          }
+          function start() {
+            if (running || reduced) return;
+            running = true;
+            rafId = requestAnimationFrame(frame);
+          }
+          function stop() {
+            running = false;
+            cancelAnimationFrame(rafId);
+          }
+
+          window.addEventListener('pointermove', function (e) {
+            if (pointer.targetX < -9000) { pointer.x = e.clientX; pointer.y = e.clientY; }
+            pointer.targetX = e.clientX;
+            pointer.targetY = e.clientY;
+            pointer.targetStrength = 1;
+          }, { passive: true });
+          window.addEventListener('pointerdown', function (e) {
+            pointer.targetX = e.clientX;
+            pointer.targetY = e.clientY;
+            pointer.targetStrength = 1;
+            burst.x = e.clientX;
+            burst.started = performance.now();
+          }, { passive: true });
+          document.documentElement.addEventListener('pointerleave', function () {
+            pointer.targetStrength = 0;
+          });
+          window.addEventListener('blur', function () { pointer.targetStrength = 0; });
+          window.addEventListener('resize', resize);
+          document.addEventListener('visibilitychange', function () {
+            if (document.hidden) stop(); else start();
+          });
+          if (darkScheme.addEventListener) {
+            darkScheme.addEventListener('change', function () { if (reduced) draw(1400); });
+          }
+
+          resize();
+          start();
+        })();
 
         /* Episode search and pillar filter */
         var buttons = document.querySelectorAll('.filters button');
